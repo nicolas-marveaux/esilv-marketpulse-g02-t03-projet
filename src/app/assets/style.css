@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  background: #f6f7f9;
+  color: #111827;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.label {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+table {
+  width: 100%;
+  margin: 16px 0;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+th,
+td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.verdict {
+  background: #ffffff;
+  border-left: 4px solid #534ab7;
+  padding: 12px 16px;
+  font-weight: 600;
+}
+
+.error {
+  background: #fdecec;
+  color: #8a1c1c;
+  border-radius: 8px;
+  padding: 16px;
+}
