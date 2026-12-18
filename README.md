@@ -12,9 +12,9 @@ et les deux banques ont-elles fait mieux que le CAC 40 ?
 
 | Sur 1 an | BNP Paribas | Société Générale | CAC 40 |
 |---|---|---|---|
-| Rendement | +13,6 % | -1,5 % | -0,8 % |
+| Rendement | +14,4 % | -0,8 % | -0,2 % |
 | Volatilité annualisée | 27,9 % | 35,5 % | 14,5 % |
-| Ratio de Sharpe | 0,40 | -0,11 | -0,22 |
+| Ratio de Sharpe | 0,42 | -0,09 | -0,18 |
 
 BNP Paribas : oui. Elle a le meilleur rendement pour le risque pris et fait mieux que le CAC 40.
 Société Générale : non. Son rendement est inférieur à celui du CAC 40 pour une volatilité plus que
